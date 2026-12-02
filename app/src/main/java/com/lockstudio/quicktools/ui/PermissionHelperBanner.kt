@@ -70,9 +70,9 @@ fun readPermissionSnapshot(context: Context): PermissionStatusSnapshot {
 }
 
 fun openLockScreenNotificationSettings(context: Context) {
-    val lockscreenIntent = Intent(Settings.ACTION_LOCKSCREEN_SETTINGS).apply {
-        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-    }
+  val intent = Intent(Settings.ACTION_SECURITY_SETTINGS).apply {
+    addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+}
     val fallbackIntent = Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).apply {
         putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName)
         addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
