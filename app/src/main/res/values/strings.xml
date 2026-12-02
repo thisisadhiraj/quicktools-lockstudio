@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuickTools Lock Studio</string>
+    <string name="clock_widget_name">Live Digital Clock (HH:mm:ss)</string>
+    <string name="clock_widget_description">Displays live hours, minutes, and seconds on home or lock screen.</string>
+</resources>
